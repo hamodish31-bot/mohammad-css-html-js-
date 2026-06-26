@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>store</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="admin.html" class="nav-link">Admin Panel</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div>
+            <input type="text" id="searchInput" placeholder="Search products..." onkeyup="sortAndFilter()">
+                <select id="categoryFilter" onchange="sortAndFilter()">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="shose">shose</option>
+                </select>
+            </div>
+            <div>
+                <select name="" id="sortOrder" onchange="sortAndFilter()">
+                    <option value="all">All Prices</option>
+                    <option value="lowToHigh">Low to High</option>
+                    <option value="highToLow">High to Low</option>
+                </select>
+            </div>
+        </section>
+        <h1>Products</h1>
+        <div id="storeContainer" class="products-grid"></div>
+    </main>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
